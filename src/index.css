@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --surface-base: #0a0d12;
+    --surface-card: #131820;
+    --surface-elevated: #1a212d;
+    --accent-volt: #c8ff2e;
+    --accent-emerald: #34d399;
+    --accent-amber: #f59e0b;
+    --accent-danger: #ef4444;
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    font-family: "Noto Sans TC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--surface-base);
+    color: #f4f7fb;
+    margin: 0;
+    min-height: 100dvh;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.tabular-nums-strict {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.surface-card {
+  background: linear-gradient(180deg, rgba(24, 30, 40, 0.96) 0%, rgba(17, 22, 30, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.36);
+}
+
+.surface-subtle {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
