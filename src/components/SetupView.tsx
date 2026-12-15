@@ -72,7 +72,7 @@ export function SetupView({
               LOCAL 3D POSE COACH
             </p>
             <h1 className="mt-0.5 text-2xl font-black tracking-tight text-white">
-              重訓動作教練
+              重訓動作
             </h1>
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.06] px-3 py-1.5 text-[11px] font-medium text-[#CBD5E1]">
